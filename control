@@ -1,0 +1,21 @@
+Package: nmap-exploit-gui
+Version: 2.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.6), nmap (>= 7.0), python3-urwid
+Maintainer: Security Tools
+Description: Nmap Exploit GUI - Interactive Menu-Driven Scanner
+ A beautiful text-based interface for Nmap with menu selection,
+ multiple scanning modes, timing options, and output formats.
+ .
+ Features:
+ - Menu-driven interface with keyboard shortcuts
+ - Multiple scan modes (SYN, TCP, UDP, etc.)
+ - Timing control options (T0-T5)
+ - Multi-format output (XML, JSON, Grepable)
+ - Host discovery configuration
+ - Firewall/IDS evasion techniques
+ - Interactive menu system like Metasploit/SET
+ .
+ Usage: nmap-gui
